@@ -1,0 +1,6 @@
+{
+  "name": "Benchmark-TC",
+  "description": "Premium Computer & Technology Accessories Marketplace with advanced customer and admin dashboards and Gemini-powered smart assistant.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

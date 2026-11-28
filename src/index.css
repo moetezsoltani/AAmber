@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* ============================================================
+     BENCHMARKT "PRO PRODUCT" theme — poster-matched palette.
+     The app was built on a blue (primary) + cyan (accent) system.
+     We remap those two scales globally so every existing utility
+     (bg-blue-600, text-cyan-400, gradients, rings…) renders in the
+     poster's neon lime-green language with no per-component edits.
+     -> blue-*  becomes vivid green (primary / buttons)
+     -> cyan-*  becomes lime        (bright accent / highlights)
+     ============================================================ */
+
+  /* Primary — green (formerly blue) */
+  --color-blue-50:  #f0fdf4;
+  --color-blue-100: #dcfce7;
+  --color-blue-200: #bbf7d0;
+  --color-blue-300: #86efac;
+  --color-blue-400: #4ade80;
+  --color-blue-500: #22c55e;
+  --color-blue-600: #16a34a;
+  --color-blue-700: #15803d;
+  --color-blue-800: #166534;
+  --color-blue-900: #14532d;
+  --color-blue-950: #052e16;
+
+  /* Accent — lime (formerly cyan) */
+  --color-cyan-50:  #f7fee7;
+  --color-cyan-100: #ecfccb;
+  --color-cyan-200: #d9f99d;
+  --color-cyan-300: #bef264;
+  --color-cyan-400: #a3e635;
+  --color-cyan-500: #84cc16;
+  --color-cyan-600: #65a30d;
+  --color-cyan-700: #4d7c0f;
+  --color-cyan-800: #3f6212;
+  --color-cyan-900: #365314;
+  --color-cyan-950: #1a2e05;
+}
+
+@variant dark (&:where(.dark, .dark *));

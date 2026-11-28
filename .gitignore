@@ -1,0 +1,12 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+turso-local.db
+turso-local.db-journal
+turso-local.db-wal
+.db-engine
